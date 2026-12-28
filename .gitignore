@@ -1,0 +1,6 @@
+node_modules/
+/library/
+dist/
+*.xf
+.DS_Store
+captures/

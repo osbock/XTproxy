@@ -1,0 +1,32 @@
+{
+  "name": "xtproxy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A library of ready-to-run xTool laser jobs, replayable without xTool Studio",
+  "type": "module",
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "start": "npm run build && electron .",
+    "build": "node scripts/build.ts",
+    "xtproxy": "node src/cli.ts",
+    "test": "node --test test/*.test.ts",
+    "test:app": "npm run build && node --test test/app.e2e.ts",
+    "typecheck": "tsc",
+    "laser": "node src/laser-cli.ts",
+    "sim": "node src/sim/run.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/ws": "^8.18.2",
+    "electron": "^45.8.2",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2"
+  },
+  "main": "dist/main.mjs",
+  "dependencies": {
+    "ws": "^8.23.4"
+  }
+}

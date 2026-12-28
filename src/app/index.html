@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src job:">
+  <title>XTproxy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <input id="search" type="search" placeholder="Search name, tag, material…" aria-label="Search jobs">
+    <span id="status"></span>
+    <button id="import">Import…</button>
+  </header>
+  <main>
+    <section id="grid" aria-label="Jobs"></section>
+    <aside id="detail" hidden aria-label="Job details"></aside>
+  </main>
+  <div id="drop" hidden>Drop .xf jobs to add them</div>
+  <div id="notices" role="status"></div>
+  <script type="module" src="renderer.js"></script>
+</body>
+</html>
